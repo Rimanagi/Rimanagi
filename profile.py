@@ -52,11 +52,11 @@ def draw(calendar):
         svg.append(f'<rect x="{32+x*16}" y="{74+y*16}" width="12" height="12" rx="3" fill="{color}"/>')
     svg.append('<g class="snake">')
     for x, y in active:
-        t = .02 + .94 * route.index((x, y)) / len(route)
+        t = .01 + .87 * route.index((x, y)) / (len(route) - 1)
         svg.append(f'<rect x="{32+x*16}" y="{74+y*16}" width="12" height="12" rx="3" fill="#232326"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;{t:.5f};{t+.005:.5f};.975;1" dur="20s" repeatCount="indefinite"/></rect>')
     for i in reversed(range(8)):
         color = "#fff3e7" if not i else "#ff2424"
-        svg.append(f'<circle r="{6.6-i*.58:.2f}" fill="{color}" opacity="{1-i*.08:.2f}"><animateMotion path="{path}" keyPoints="0;0;1;1" keyTimes="0;{.02+i*.003:.3f};{.96+i*.003:.3f};1" calcMode="linear" dur="20s" repeatCount="indefinite"/></circle>')
+        svg.append(f'<circle r="{6.6-i*.58:.2f}" fill="{color}" opacity="{1-i*.08:.2f}"><animateMotion path="{path}" keyPoints="0;0;1;1" keyTimes="0;{.01+i*.011:.3f};{.88+i*.011:.3f};1" calcMode="linear" dur="20s" repeatCount="indefinite"/></circle>')
     svg.append("</g></svg>")
     return "\n".join(svg)
 
