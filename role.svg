@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 50" width="520" height="50">
+<style>
+text{fill:#171719;font:600 24px monospace}
+@media(prefers-color-scheme:dark){text{fill:#efebe8}}
+@media(prefers-reduced-motion:no-preference){
+#reveal{animation:type 1.7s steps(31,end) both}
+#cursor{animation:type 1.7s steps(31,end) both,blink .75s step-end 4}
+}
+@keyframes type{from{transform:translateX(-448px)}to{transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<clipPath id="line"><rect id="reveal" x="30" width="450" height="50"/></clipPath>
+<text x="30" y="34" clip-path="url(#line)" textLength="448" lengthAdjust="spacingAndGlyphs">Senior Python Backend Developer</text>
+<rect id="cursor" x="482" y="12" width="4" height="27" fill="#df2525"/>
+</svg>
