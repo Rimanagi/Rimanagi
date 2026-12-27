@@ -1,0 +1,30 @@
+name: Medusa activity
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['profile.py', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency: medusa-activity
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - run: python3 profile.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish only changed activity
+        run: |
+          git add activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Medusa activity'
+          git push origin HEAD:master
