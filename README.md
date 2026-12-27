@@ -4,6 +4,8 @@
   <img src="./role.svg" width="520" alt="Senior Python Backend Developer">
 </p>
 
+<p align="center">I graduated from <strong>ITMO University</strong> and now work at <strong>Gazprom</strong>.</p>
+
 <p align="center">
   <img src="./stack.svg" width="780" alt="Python, FastAPI, PostgreSQL, Redis, Kafka, Docker">
 </p>
