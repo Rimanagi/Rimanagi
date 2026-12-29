@@ -383,6 +383,7 @@
 <rect x="848" y="202" width="12" height="12" rx="3" fill="#232326"/>
 <rect x="864" y="106" width="12" height="12" rx="3" fill="#ffaaa0"/>
 <rect x="864" y="122" width="12" height="12" rx="3" fill="#232326"/>
+<rect x="864" y="138" width="12" height="12" rx="3" fill="#232326"/>
 <g class="snake">
 <rect x="112" y="202" width="12" height="12" rx="3" fill="#232326"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.13725;0.14225;.975;1" dur="20s" repeatCount="indefinite"/></rect>
 <rect x="624" y="122" width="12" height="12" rx="3" fill="#232326"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66812;0.67312;.975;1" dur="20s" repeatCount="indefinite"/></rect>
